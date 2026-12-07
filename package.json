@@ -49,8 +49,7 @@
     "capture:audit": "tsx --env-file=.env scripts/capture-audit-fixture.ts",
     "capture:credits": "tsx --env-file=.env scripts/capture-credits-fixture.ts",
     "capture:sessions": "tsx --env-file=.env scripts/capture-sessions-fixture.ts",
-    "capture:cowork-projects": "tsx --env-file=.env scripts/capture-cowork-projects-fixture.ts",
-    "export:public": "tsx scripts/public-export/export.ts"
+    "capture:cowork-projects": "tsx --env-file=.env scripts/capture-cowork-projects-fixture.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",

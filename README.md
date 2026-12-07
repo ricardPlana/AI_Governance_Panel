@@ -177,8 +177,7 @@ config/               rates, budgets and account classification rules
 [`docs/operations.md`](docs/operations.md) lists the operational rules that were expensive to
 learn, and [`docs/kpi-definitions.md`](docs/kpi-definitions.md) defines every measure.
 
-This repository is exported from a private one, so a change made here directly is overwritten by
-the next export. Open an issue or a pull request and it is carried over by hand.
+Issues and pull requests are welcome.
 
 ## Prior art
 
