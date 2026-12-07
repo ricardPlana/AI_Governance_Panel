@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    /* ECharts-free, but the scripts spread partial option-ish objects into MERGE parameter maps;
+       the exact-optional check adds noise there without catching anything. */
+    "exactOptionalPropertyTypes": false
+  },
+  "include": ["**/*.ts"]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "ai-governance-panel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cross-stack AI usage, cost and governance panel for GitHub Copilot, M365 Copilot, Copilot Studio and Azure AI Foundry",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --build && tsc --noEmit -p scripts && npm run typecheck --workspace @aigov/web",
+    "typecheck:clean": "tsc --build --clean",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:up": "docker compose --env-file .env -f docker/sql/docker-compose.yml up -d",
+    "db:down": "docker compose --env-file .env -f docker/sql/docker-compose.yml down",
+    "db:logs": "docker compose --env-file .env -f docker/sql/docker-compose.yml logs -f",
+    "db:reset": "docker compose --env-file .env -f docker/sql/docker-compose.yml down -v && npm run db:up",
+    "stack:up": "docker compose --env-file .env -f docker/docker-compose.yml up -d --build",
+    "stack:down": "docker compose --env-file .env -f docker/docker-compose.yml down",
+    "stack:logs": "docker compose --env-file .env -f docker/docker-compose.yml logs -f",
+    "stack:ps": "docker compose --env-file .env -f docker/docker-compose.yml ps -a",
+    "stack:seed": "docker compose --env-file .env -f docker/docker-compose.yml run --rm tools npx tsx scripts/seed.ts",
+    "stack:fresh": "docker compose --env-file .env -f docker/docker-compose.yml run --rm tools sh -c \"npx tsx scripts/fresh.ts && npx tsx scripts/sync-config.ts\"",
+    "db:migrate": "tsx --env-file=.env scripts/migrate.ts",
+    "test:int": "vitest run --config vitest.int.config.ts",
+    "ingest": "tsx --env-file=.env scripts/ingest-csv.ts",
+    "seed": "tsx --env-file=.env scripts/seed.ts",
+    "config:sync": "tsx --env-file=.env scripts/sync-config.ts",
+    "test:kpi": "npm run seed && vitest run --config vitest.kpi.config.ts",
+    "collect": "tsx --env-file=.env scripts/collect.ts",
+    "collect:check": "tsx --env-file=.env scripts/collect.ts --check",
+    "api": "tsc --build && cd apps/api && func start --port ${AIGOV_API_PORT:-7080}",
+    "build:api": "tsx scripts/bundle-functions.ts api",
+    "build:collector": "tsx scripts/bundle-functions.ts collector-host",
+    "build:web": "npm run build --workspace @aigov/web",
+    "dev:web": "npm run dev --workspace @aigov/web",
+    "db:fresh": "tsx --env-file=.env scripts/fresh.ts && npm run config:sync",
+    "capture:fixtures": "tsx --env-file=.env scripts/capture-fixtures.ts",
+    "capture:audit": "tsx --env-file=.env scripts/capture-audit-fixture.ts",
+    "capture:credits": "tsx --env-file=.env scripts/capture-credits-fixture.ts",
+    "capture:sessions": "tsx --env-file=.env scripts/capture-sessions-fixture.ts",
+    "capture:cowork-projects": "tsx --env-file=.env scripts/capture-cowork-projects-fixture.ts",
+    "export:public": "tsx scripts/public-export/export.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^22.18.0",
+    "eslint": "^9.39.0",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.23.12",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@aigov/collectors": "*",
+    "@aigov/core": "*"
+  }
+}

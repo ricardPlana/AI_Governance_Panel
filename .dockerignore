@@ -1,0 +1,33 @@
+# Build context for docker/app/Dockerfile is the repo root. Anything listed here never reaches an
+# image layer — which matters most for the first block: a secret copied into a layer survives in
+# the image history even if a later step deletes it.
+
+# Secrets — the containers get their configuration from docker/docker-compose.yml, never from .env
+.env
+.env.*
+!.env.example
+*.local.json
+*.pem
+*.pfx
+*.cer
+tests/fixtures/raw/
+
+# Rebuilt inside the image
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+apps/api/deploy/
+# Recursive on purpose: a host-built packages/*/tsconfig.tsbuildinfo without its dist/ makes
+# `tsc --build` inside the image believe core is up to date, and skip emitting it.
+**/*.tsbuildinfo
+coverage/
+
+# Not needed to build or run
+.git/
+.github/
+.vscode/
+.idea/
+.preview/
+.playwright-mcp/
+overview.png

@@ -1,0 +1,76 @@
+name: Deploy web and API
+
+# Manual only. Nothing deploys on push until the operator decides it should — this workflow ships the
+# panel to the tenant's people, so a merge must not be enough to publish it.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-swa
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # Holds AZURE_TENANT_ID (shared with the collector deploy) and any approval gate.
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # The same gates as CI. A manual deploy from a branch that never passed them is exactly the
+      # case worth stopping.
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+
+      - name: Build web
+        run: npm run build:web
+
+      # SWA builds the API in isolation and cannot resolve the @aigov/core workspace package, so it
+      # receives a self-contained bundle instead (scripts/bundle-functions.ts) and skips its own build.
+      - name: Bundle API
+        run: npm run build:api
+
+      # SWA reads its config from the root of the deployed app. It lives in infra/ so access rules
+      # are reviewed as infrastructure; it is copied in at the last moment, with the tenant id put
+      # into the sign-in issuer — that is what restricts sign-in to this tenant, and it is kept out
+      # of the repository. A config still holding the placeholder would fail every sign-in, so the
+      # step refuses to ship one.
+      - name: Add the SWA config to the build
+        env:
+          TENANT_ID: ${{ vars.AZURE_TENANT_ID }}
+        run: |
+          if [[ ! "$TENANT_ID" =~ ^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$ ]]; then
+            echo "::error::Set the AZURE_TENANT_ID variable on the production environment (infra/README.md)"
+            exit 1
+          fi
+          sed "s/__AIGOV_TENANT_ID__/$TENANT_ID/" infra/staticwebapp.config.json \
+            > apps/web/dist/staticwebapp.config.json
+          if grep -q '__AIGOV_' apps/web/dist/staticwebapp.config.json; then
+            echo "::error::A placeholder is left in staticwebapp.config.json"
+            exit 1
+          fi
+
+      # Pinned to a commit, not the `v1` tag: this action receives the deployment token, and a tag
+      # can be moved to code that exfiltrates it. Re-resolve deliberately when upgrading:
+      #   git ls-remote --tags https://github.com/Azure/static-web-apps-deploy.git
+      - name: Deploy
+        uses: Azure/static-web-apps-deploy@1a947af9992250f3bc2e68ad0754c0b0c11566c9 # v1 (2026-10-10)
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          action: upload
+          app_location: apps/web/dist
+          output_location: ''
+          skip_app_build: true
+          api_location: apps/api/deploy
+          skip_api_build: true

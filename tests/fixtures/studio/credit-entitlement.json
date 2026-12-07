@@ -1,0 +1,30 @@
+{
+  "entitlement": {
+    "unit": "Count",
+    "capacity": {
+      "entitled": { "value": 50000.0 },
+      "consumed": {
+        "value": 1234.56,
+        "consumptionType": "MonthToDate",
+        "lastUpdatedOn": "2026-08-15T00:00:00Z",
+        "writeOff": 0.0
+      },
+      "unit": "NotSpecified",
+      "allocated": { "value": 8000.0, "autoAllocated": 0.0 },
+      "availableQuantity": 48765.44,
+      "status": "WithinCapacity",
+      "licenses": []
+    },
+    "payGo": {
+      "entitled": { "value": 0.0 },
+      "consumed": {
+        "value": 0.0,
+        "consumptionType": "MonthToDate",
+        "lastUpdatedOn": "2026-08-14T00:00:00Z",
+        "writeOff": 0.0
+      }
+    }
+  },
+  "entitlementId": "MCSMessages",
+  "productCategories": []
+}

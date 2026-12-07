@@ -1,0 +1,31 @@
+{
+  "value": [
+    {
+      "conversationtranscriptid": "feedface-0001-4000-8000-000000000001",
+      "createdon": "2026-08-13T09:14:22Z",
+      "conversationstarttime": "2026-08-13T09:02:10Z",
+      "schematype": "AgentTranscript",
+      "_bot_conversationtranscriptid_value": "feedface-b0t1-4000-8000-00000000aaaa"
+    },
+    {
+      "conversationtranscriptid": "feedface-0002-4000-8000-000000000002",
+      "createdon": "2026-08-13T17:40:00Z",
+      "conversationstarttime": "2026-08-13T17:31:45Z",
+      "schematype": "AgentTranscript",
+      "_bot_conversationtranscriptid_value": "feedface-b0t1-4000-8000-00000000aaaa"
+    },
+    {
+      "conversationtranscriptid": "feedface-0003-4000-8000-000000000003",
+      "createdon": "2026-08-14T00:20:00Z",
+      "conversationstarttime": "2026-08-13T23:51:00Z",
+      "schematype": "AgentTranscript",
+      "_bot_conversationtranscriptid_value": "feedface-b0t2-4000-8000-00000000bbbb"
+    },
+    {
+      "conversationtranscriptid": "feedface-0004-4000-8000-000000000004",
+      "createdon": "2026-08-14T11:05:00Z",
+      "conversationstarttime": null,
+      "schematype": "AgentTranscript"
+    }
+  ]
+}

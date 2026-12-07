@@ -1,0 +1,4 @@
+User ID,Display name,Total tasks,Scheduled tasks,User-initiated tasks,Active days,Last activity date
+user-a1b2c3d4@example.invalid,redacted-a1b2c3d4,42,12,30,9,2026-08-17
+user-e5f6a7b8@example.invalid,redacted-e5f6a7b8,7,0,7,3,2026-08-15
+user-c9d0e1f2@example.invalid,redacted-c9d0e1f2,0,0,0,0,

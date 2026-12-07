@@ -1,0 +1,45 @@
+# Local development database.
+#
+# The host here is arm64 (Apple Silicon) but Microsoft ships mssql/server for linux/amd64 only,
+# so this runs under Rosetta emulation. That is the supported path today: Azure SQL Edge was the
+# native arm64 image and has been retired.
+#
+# Production is Azure SQL Database (serverless) with Entra authentication and no passwords. The
+# SA password below exists only because a local container has no Entra to authenticate against.
+#
+# Host port defaults to 1434, not 1433: this machine already runs another project's SQL Server
+# on the default port. Override with AIGOV_SQL_PORT if 1434 is taken too.
+name: aigov
+
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    container_name: aigov-sql
+    environment:
+      ACCEPT_EULA: 'Y'
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?set MSSQL_SA_PASSWORD in .env (see .env.example)}
+      MSSQL_PID: Developer
+      # Caps SQL Server's own memory. Left alone it sizes itself to the Docker VM and was OOM-killed
+      # once on a 2.9 GB VM shared with other containers (docs/operations.md, rule 9). 2048 is its minimum.
+      MSSQL_MEMORY_LIMIT_MB: ${AIGOV_SQL_MEMORY_MB:-2048}
+    ports:
+      - '${AIGOV_SQL_PORT:-1434}:1433'
+    volumes:
+      - aigov-sql-data:/var/opt/mssql
+    # Healthy means every database is ONLINE, not just that the server accepts logins: after a
+    # restart `aigov` spends a few seconds in recovery, and a client that connects to it then gets
+    # "Login failed for user 'sa'", which reads as a wrong password.
+    healthcheck:
+      test:
+        [
+          'CMD-SHELL',
+          '/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$$MSSQL_SA_PASSWORD" -C -b -Q "IF EXISTS (SELECT 1 FROM sys.databases WHERE state_desc <> ''ONLINE'') RAISERROR(''recovering'', 16, 1)" || exit 1',
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+
+volumes:
+  aigov-sql-data:

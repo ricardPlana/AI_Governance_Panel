@@ -1,0 +1,108 @@
+<!doctype html>
+<!--
+  Served by Static Web Apps for a 403: signed in, but holding neither Panel.Exec nor Panel.Admin.
+
+  Deliberately outside the React app. The route rule for "/*" requires a panel role, so the bundle
+  would itself be refused to the very people who land here; staticwebapp.config.json exempts this
+  one file instead. It must therefore stay self-contained and carry no data.
+
+  The integrated Entra provider accepts any Microsoft account, so the usual cause is signing in
+  with the wrong one — a personal account, or a different tenant. The page shows which account is
+  signed in, read from /.auth/me in this browser only; nothing is sent anywhere or logged.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>No access · AI Governance Panel</title>
+    <style>
+      /* The same tokens as src/theme.css, inlined: this page cannot load the app's stylesheet. */
+      :root {
+        --page: #f9f9f7;
+        --surface: #fcfcfb;
+        --text-primary: #0b0b0b;
+        --text-secondary: #52514e;
+        --border: rgba(11, 11, 11, 0.1);
+        --link: #2a78d6;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --page: #0d0d0d;
+          --surface: #1a1a19;
+          --text-primary: #ffffff;
+          --text-secondary: #c3c2b7;
+          --border: rgba(255, 255, 255, 0.1);
+          --link: #3987e5;
+        }
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 16px;
+        box-sizing: border-box;
+        background: var(--page);
+        color: var(--text-primary);
+        font:
+          15px/1.55 system-ui,
+          -apple-system,
+          'Segoe UI',
+          sans-serif;
+      }
+      main {
+        max-width: 30rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 28px;
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 12px;
+      }
+      p {
+        margin: 0 0 12px;
+        color: var(--text-secondary);
+      }
+      strong {
+        color: var(--text-primary);
+        overflow-wrap: anywhere;
+      }
+      a {
+        color: var(--link);
+      }
+      [hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You don’t have access to this panel</h1>
+      <p id="who" hidden>You’re signed in as <strong id="account"></strong>.</p>
+      <p>
+        Access is by invitation, for either an executive or an administrator role. If you should
+        have one, ask the panel’s administrator to invite this account.
+      </p>
+      <p>
+        If you meant to sign in with your work account, <a href="/logout">sign out</a> and sign in
+        again with that one.
+      </p>
+    </main>
+    <script>
+      fetch('/.auth/me')
+        .then((response) => (response.ok ? response.json() : null))
+        .then((body) => {
+          const details = body && body.clientPrincipal && body.clientPrincipal.userDetails;
+          if (!details) return;
+          document.getElementById('account').textContent = details;
+          document.getElementById('who').hidden = false;
+        })
+        .catch(() => {
+          /* The page reads correctly without the account name. */
+        });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist-tsc",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "verbatimModuleSyntax": false,
+    "composite": false,
+    "types": ["vite/client"],
+
+    /* Relaxed for this package only.
+     *
+     * `exactOptionalPropertyTypes` is valuable in the data layer, where a nullable column and an
+     * absent one mean different things. Against ECharts' option types — hundreds of deeply
+     * optional config fields — it produces noise rather than safety: every spread of a partial
+     * option needs a cast that asserts nothing. Everything else stays strict, including
+     * `noUncheckedIndexedAccess`, which does catch real lookups here. */
+    "exactOptionalPropertyTypes": false,
+    "noPropertyAccessFromIndexSignature": false
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

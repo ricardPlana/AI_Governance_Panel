@@ -1,0 +1,32 @@
+{
+  "value": [
+    {
+      "botid": "feedface-b0t1-4000-8000-00000000aaaa",
+      "name": "redacted-hr-assist",
+      "schemaname": "cr123_hrassist",
+      "statecode": 0,
+      "createdon": "2026-02-01T10:00:00Z",
+      "modifiedon": "2026-08-10T10:00:00Z",
+      "_ownerid_value": "feedface-0wn1-4000-8000-00000000cccc",
+      "_ownerid_value@OData.Community.Display.V1.FormattedValue": "redacted-owner-one"
+    },
+    {
+      "botid": "feedface-b0t2-4000-8000-00000000bbbb",
+      "name": "redacted-it-helpdesk",
+      "schemaname": "cr123_ithelpdesk",
+      "statecode": 0,
+      "createdon": "2026-03-15T10:00:00Z",
+      "modifiedon": "2026-08-01T10:00:00Z",
+      "_ownerid_value": null
+    },
+    {
+      "botid": "feedface-b0t3-4000-8000-00000000dddd",
+      "name": "redacted-retired-bot",
+      "schemaname": "cr123_retired",
+      "statecode": 1,
+      "createdon": "2025-11-01T10:00:00Z",
+      "modifiedon": "2026-05-01T10:00:00Z",
+      "_ownerid_value": null
+    }
+  ]
+}

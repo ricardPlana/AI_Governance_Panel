@@ -1,0 +1,25 @@
+#!/bin/sh
+# Sourced by the nginx entrypoint before /etc/nginx/templates is rendered.
+#
+# The container equivalent of the `swaAuthStub` in apps/web/vite.config.ts: Static Web Apps would
+# authenticate the user and forward `x-ms-client-principal`; locally there is no SWA, so nginx
+# presents one fixed development principal, both on /.auth/me and on every /api request.
+#
+# Fails closed: any role other than the two panel roles stops the container rather than starting a
+# panel that silently shows the wrong audience's view.
+
+aigov_role="${AIGOV_DEV_ROLE:-Panel.Admin}"
+case "$aigov_role" in
+  Panel.Admin | Panel.Exec) ;;
+  *)
+    echo "AIGOV_DEV_ROLE must be Panel.Admin or Panel.Exec, got '$aigov_role'" >&2
+    exit 1
+    ;;
+esac
+
+AIGOV_PRINCIPAL_JSON=$(printf '{"identityProvider":"aad","userId":"local-dev","userDetails":"dev@example.invalid","userRoles":["anonymous","authenticated","%s"]}' "$aigov_role")
+AIGOV_PRINCIPAL_B64=$(printf '%s' "$AIGOV_PRINCIPAL_JSON" | base64 | tr -d '\n')
+AIGOV_API_UPSTREAM="${AIGOV_API_UPSTREAM:-api:80}"
+export AIGOV_PRINCIPAL_JSON AIGOV_PRINCIPAL_B64 AIGOV_API_UPSTREAM
+
+echo "aigov: serving the panel as $aigov_role, API at $AIGOV_API_UPSTREAM"

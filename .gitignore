@@ -1,0 +1,42 @@
+# Secrets — never commit. See docs/permissions-matrix.md
+.env
+.env.*
+!.env.example
+*.local.json
+*.pem
+*.pfx
+*.cer
+
+# Unsanitized API payloads. Fixtures are redacted AT CAPTURE (see packages/core saveFixture);
+# this directory is the second line of defence, not the first.
+tests/fixtures/raw/
+
+# Build output
+dist/
+apps/api/deploy/
+apps/collector-host/deploy/
+build/
+*.tsbuildinfo
+coverage/
+
+# Dependencies
+node_modules/
+
+# Azure Functions local state
+local.settings.json
+bin/
+obj/
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local preview artefacts
+.preview/
+.playwright-mcp/
+
+# Editor-local. The Azure Functions extension writes deploy tasks here that would ship apps/api
+# unbundled; deploys go through scripts/bundle-functions.ts and the workflows instead.
+.vscode/

@@ -1,0 +1,45 @@
+{
+  "unitRates": [
+    {
+      "surface": "GitHubCopilot",
+      "unit": "premium_request",
+      "currency": "USD",
+      "ratePerUnit": 0.04,
+      "validFrom": "2026-01-01"
+    },
+    {
+      "surface": "GitHubCopilot",
+      "unit": "license",
+      "currency": "USD",
+      "ratePerUnit": 19.0,
+      "validFrom": "2026-01-01"
+    },
+    {
+      "surface": "M365Copilot",
+      "unit": "license",
+      "currency": "EUR",
+      "ratePerUnit": 28.1,
+      "validFrom": "2026-01-01"
+    },
+    {
+      "surface": "CopilotStudio",
+      "unit": "copilot_credit",
+      "currency": "EUR",
+      "ratePerUnit": 0.01,
+      "validFrom": "2026-01-01"
+    }
+  ],
+  "fxRates": [
+    {
+      "currency": "USD",
+      "validFrom": "2026-01-01",
+      "eurPer1": 0.95
+    },
+    {
+      "currency": "USD",
+      "validFrom": "2026-06-01",
+      "eurPer1": 0.92
+    }
+  ],
+  "modelMultipliers": []
+}

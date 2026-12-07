@@ -1,0 +1,63 @@
+{
+  "cost": 0,
+  "timespan": "2026-08-13T00:00:00Z/2026-08-15T00:00:00Z",
+  "interval": "P1D",
+  "value": [
+    {
+      "id": "/subscriptions/feedface-1111-2222-3333-444455556666/providers/Microsoft.Insights/metrics/ProcessedPromptTokens",
+      "type": "Microsoft.Insights/metrics",
+      "name": { "value": "ProcessedPromptTokens", "localizedValue": "Processed Prompt Tokens" },
+      "unit": "Count",
+      "timeseries": [
+        {
+          "metadatavalues": [
+            { "name": { "value": "modeldeploymentname" }, "value": "gpt-4o-prod" }
+          ],
+          "data": [
+            { "timeStamp": "2026-08-13T00:00:00Z", "total": 1250000 },
+            { "timeStamp": "2026-08-14T00:00:00Z", "total": 980000 }
+          ]
+        },
+        {
+          "metadatavalues": [
+            { "name": { "value": "modeldeploymentname" }, "value": "embeddings-prod" }
+          ],
+          "data": [
+            { "timeStamp": "2026-08-13T00:00:00Z", "total": 44000 },
+            { "timeStamp": "2026-08-14T00:00:00Z" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "/subscriptions/feedface-1111-2222-3333-444455556666/providers/Microsoft.Insights/metrics/GeneratedTokens",
+      "type": "Microsoft.Insights/metrics",
+      "name": { "value": "GeneratedTokens", "localizedValue": "Generated Tokens" },
+      "unit": "Count",
+      "timeseries": [
+        {
+          "metadatavalues": [
+            { "name": { "value": "modeldeploymentname" }, "value": "gpt-4o-prod" }
+          ],
+          "data": [
+            { "timeStamp": "2026-08-13T00:00:00Z", "total": 310000 },
+            { "timeStamp": "2026-08-14T00:00:00Z", "total": 275000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "/subscriptions/feedface-1111-2222-3333-444455556666/providers/Microsoft.Insights/metrics/SomethingElse",
+      "name": { "value": "SomethingElse" },
+      "unit": "Count",
+      "timeseries": [
+        {
+          "metadatavalues": [
+            { "name": { "value": "modeldeploymentname" }, "value": "gpt-4o-prod" }
+          ],
+          "data": [{ "timeStamp": "2026-08-13T00:00:00Z", "total": 99 }]
+        }
+      ]
+    }
+  ]
+}

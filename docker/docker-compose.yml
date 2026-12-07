@@ -1,0 +1,87 @@
+# The whole panel, locally, in containers:
+#
+#   npm run stack:up      build and start  →  http://localhost:5180
+#   npm run stack:seed    synthetic data, for a database with nothing collected yet
+#   npm run stack:down    stop (the database volume is kept)
+#
+#   sql    SQL Server 2022 — the same container and volume `npm run db:up` starts (included below)
+#   tools  one-shot: migrations, views and config sync; exits when done
+#   api    the Functions API, built exactly as deployed to Static Web Apps
+#   web    the React build behind nginx, standing in for SWA's auth and /api routing
+#
+# Collectors still run from the host (`npm run collect`): Power Platform and Foundry authenticate
+# through the host's `az login`, and tenant credentials stay in the host's .env rather than being
+# copied into a container. The published SQL port (1434) is the same database either way.
+#
+# Ports are the panel's usual ones (docs/setup.md), so this replaces `npm run api` + `npm run
+# dev:web` rather than running beside them. Both web and API are bound to 127.0.0.1: neither
+# performs sign-in, and every caller is the development principal (AIGOV_DEV_ROLE).
+name: aigov
+
+include:
+  - sql/docker-compose.yml
+
+# Inside the compose network the database is `sql` on 1433, not localhost:1434 as in .env.
+x-sql-connection: &sql-connection
+  AIGOV_SQL_CONNECTION: Server=sql,1433;Database=aigov;User Id=sa;Password=${MSSQL_SA_PASSWORD:?set MSSQL_SA_PASSWORD in .env (see .env.example)};Encrypt=true;TrustServerCertificate=true
+
+services:
+  tools:
+    build:
+      context: ..
+      dockerfile: docker/app/Dockerfile
+      target: tools
+    image: aigov-tools:local
+    container_name: aigov-tools
+    environment:
+      <<: *sql-connection
+    depends_on:
+      sql:
+        condition: service_healthy
+    restart: 'no'
+
+  api:
+    build:
+      context: ..
+      dockerfile: docker/app/Dockerfile
+      target: api
+    image: aigov-api:local
+    container_name: aigov-api
+    environment:
+      <<: *sql-connection
+      AIGOV_LOG_LEVEL: ${AIGOV_LOG_LEVEL:-info}
+    ports:
+      - '127.0.0.1:${AIGOV_API_PORT:-7080}:80'
+    depends_on:
+      tools:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://localhost/api/health').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: docker/app/Dockerfile
+      target: web
+    image: aigov-web:local
+    container_name: aigov-web
+    environment:
+      AIGOV_DEV_ROLE: ${AIGOV_DEV_ROLE:-Panel.Admin}
+      AIGOV_API_UPSTREAM: api:80
+    ports:
+      - '127.0.0.1:${AIGOV_WEB_PORT:-5180}:8080'
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped

@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "columns": [
+      { "name": "UsageDate", "type": "Number" },
+      { "name": "ResourceId", "type": "String" },
+      { "name": "Currency", "type": "String" },
+      { "name": "Cost", "type": "Number" }
+    ],
+    "rows": [
+      [
+        20260813,
+        "/subscriptions/feedface-1111-2222-3333-444455556666/resourcegroups/rg-ai/providers/microsoft.cognitiveservices/accounts/gpt-4o-prod",
+        "USD",
+        200.0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@aigov/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared data model, DB access, config schemas and secret resolution for the AI Governance Panel",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.13.1",
+    "@azure/keyvault-secrets": "^4.11.2",
+    "mssql": "^12.7.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/mssql": "^12.3.0"
+  }
+}

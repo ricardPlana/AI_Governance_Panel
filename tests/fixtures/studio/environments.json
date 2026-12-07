@@ -1,0 +1,38 @@
+{
+  "value": [
+    {
+      "id": "feedface-e0v1-4000-8000-000000000001",
+      "displayName": "redacted-env-prod",
+      "type": "Production",
+      "state": "Enabled",
+      "url": "https://redacted-env-prod.crm4.dynamics.com/",
+      "dataverseId": "feedface-d0v1-4000-8000-000000000001",
+      "azureRegion": "westeurope"
+    },
+    {
+      "id": "feedface-e0v2-4000-8000-000000000002",
+      "displayName": "redacted-env-sandbox",
+      "type": "Sandbox",
+      "state": "Enabled",
+      "url": "https://Redacted-Env-Sandbox.crm4.dynamics.com",
+      "dataverseId": "feedface-d0v2-4000-8000-000000000002",
+      "azureRegion": "westeurope"
+    },
+    {
+      "id": "feedface-e0v3-4000-8000-000000000003",
+      "displayName": "redacted-env-default",
+      "type": "Default",
+      "state": "Enabled",
+      "url": "https://redacted-env-default.crm4.dynamics.com/",
+      "dataverseId": "feedface-d0v3-4000-8000-000000000003",
+      "azureRegion": "westeurope"
+    },
+    {
+      "id": "feedface-e0v4-4000-8000-000000000004",
+      "displayName": "redacted-env-no-dataverse",
+      "type": "Developer",
+      "state": "Enabled",
+      "azureRegion": "westeurope"
+    }
+  ]
+}

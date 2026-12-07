@@ -1,0 +1,4 @@
+Date,User,Model,Requests Used,Exceeds Monthly Quota,Total Monthly Quota
+2026-08-13,redacted-a1b2c3d4,gpt-4o,42,false,300
+2026-08-13,redacted-e5f6a7b8,claude-sonnet-4,318,true,300
+2026-08-14,redacted-a1b2c3d4,gpt-4o,17,false,300

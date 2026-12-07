@@ -1,0 +1,58 @@
+name: Deploy collectors
+
+# Manual only, like the web deploy: a new collector build writes into the production database
+# every night, so shipping one is a decision, not a side effect of a merge.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # OIDC: GitHub proves the workflow's identity to Entra, which hands back a short-lived token.
+  # No deployment secret or publish profile is stored anywhere.
+  id-token: write
+
+concurrency:
+  group: deploy-collector
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # Holds the variables below and, if protection rules are set on it, the approval gate.
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+
+      # One self-contained bundle: the Function App installs nothing at deploy time, so it cannot
+      # fail to resolve the @aigov/* workspace packages (scripts/bundle-functions.ts).
+      - name: Bundle the collector host
+        run: npm run build:collector
+
+      # Pinned to commits, not tags — these actions receive Azure credentials, and a tag can be
+      # moved. Re-resolve deliberately when upgrading:
+      #   git ls-remote --tags https://github.com/Azure/login.git
+      #   git ls-remote --tags https://github.com/Azure/functions-action.git
+      - name: Sign in to Azure
+        uses: azure/login@7184910d9eb2b1c5e48f7073824a90609bb9b6d6 # v2.3.1
+        with:
+          client-id: ${{ vars.AZURE_DEPLOY_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Deploy
+        uses: Azure/functions-action@c5060b3b8bb1ebbcb531abd00c822ecbaa8ea656 # v1.5.7
+        with:
+          app-name: ${{ vars.AZURE_COLLECTOR_APP_NAME }}
+          package: apps/collector-host/deploy
+          sku: flexconsumption

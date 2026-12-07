@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "columns": [
+      { "name": "Cost", "type": "Number" },
+      { "name": "UsageDate", "type": "Number" },
+      { "name": "ResourceId", "type": "String" },
+      { "name": "Currency", "type": "String" }
+    ],
+    "rows": [
+      [
+        184.52,
+        20260813,
+        "/subscriptions/feedface-1111-2222-3333-444455556666/resourcegroups/rg-ai/providers/microsoft.cognitiveservices/accounts/gpt-4o-prod",
+        "EUR"
+      ],
+      [
+        12.08,
+        20260813,
+        "/subscriptions/feedface-1111-2222-3333-444455556666/resourcegroups/rg-ai/providers/microsoft.cognitiveservices/accounts/embeddings-prod",
+        "EUR"
+      ],
+      [
+        156.31,
+        20260814,
+        "/subscriptions/feedface-1111-2222-3333-444455556666/resourcegroups/rg-ai/providers/microsoft.cognitiveservices/accounts/gpt-4o-prod",
+        "EUR"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "capturedDay": "2026-12-02",
+  "userUsage": {
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/userUsageRecords",
+    "value": [
+      {
+        "userId": "929377512",
+        "consumedQuantity": 2570.5294630000017,
+        "unit": "copilotCredit",
+        "sessionCount": 1
+      },
+      {
+        "userId": "945833670",
+        "consumedQuantity": 2053.4956549999993,
+        "unit": "copilotCredit",
+        "sessionCount": 3
+      },
+      {
+        "userId": "949951624",
+        "consumedQuantity": 1987.6929900000011,
+        "unit": "copilotCredit",
+        "sessionCount": 4
+      }
+    ]
+  },
+  "users": {
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users(id,userPrincipalName,displayName)",
+    "value": [
+      {
+        "id": "929377512",
+        "userPrincipalName": "user-52081246@example.invalid",
+        "displayName": "redacted-0b6e2750"
+      },
+      {
+        "id": "949951624",
+        "userPrincipalName": "user-8be369b6@example.invalid",
+        "displayName": "redacted-52e7e6ae"
+      },
+      {
+        "id": "945833670",
+        "userPrincipalName": "user-6adc8f66@example.invalid",
+        "displayName": "redacted-0bfdf254"
+      }
+    ]
+  },
+  "sessions": [
+    {
+      "user": "929377512",
+      "body": {
+        "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/userUsageDetails('929377512')/sessions",
+        "value": [
+          {
+            "id": "961612712",
+            "sourceSessionId": "feedface-e8dc-afc1-d1a2-f899f13e94e4",
+            "consumedQuantity": 2569.82,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T10:17:57.18Z",
+            "lastActivityDateTime": "2026-12-02T14:09:57.89Z"
+          }
+        ]
+      }
+    },
+    {
+      "user": "945833670",
+      "body": {
+        "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/userUsageDetails('945833670')/sessions",
+        "value": [
+          {
+            "id": "995915401",
+            "sourceSessionId": "feedface-b7db-312f-d0d3-5f8c6e3ff641",
+            "consumedQuantity": 563.62,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T16:41:21.013Z",
+            "lastActivityDateTime": "2026-12-02T17:06:21.81Z"
+          },
+          {
+            "id": "921807223",
+            "sourceSessionId": "feedface-8bd1-5b6f-0b93-ee980dfab5b3",
+            "consumedQuantity": 198.88,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T14:57:36.357Z",
+            "lastActivityDateTime": "2026-12-02T15:07:05.883Z"
+          },
+          {
+            "id": "921360302",
+            "sourceSessionId": "feedface-4dd9-bd3e-ca05-40aadd9016ca",
+            "consumedQuantity": 1291,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T14:53:27.383Z",
+            "lastActivityDateTime": "2026-12-02T15:45:29.673Z"
+          }
+        ]
+      }
+    },
+    {
+      "user": "949951624",
+      "body": {
+        "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/userUsageDetails('949951624')/sessions",
+        "value": [
+          {
+            "id": "919660026",
+            "sourceSessionId": "feedface-0b85-e2e5-e479-d4735f228de4",
+            "consumedQuantity": 326.81,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T08:44:56.753Z",
+            "lastActivityDateTime": "2026-12-02T11:11:29.123Z"
+          },
+          {
+            "id": "983541136",
+            "sourceSessionId": "feedface-9d9d-d6bb-5166-a55e7244e82e",
+            "consumedQuantity": 553.66,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T15:43:20.833Z",
+            "lastActivityDateTime": "2026-12-02T17:07:27.59Z"
+          },
+          {
+            "id": "953596206",
+            "sourceSessionId": "feedface-3b95-dde6-2e9d-9a8831cf3cdb",
+            "consumedQuantity": 790.73,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T09:04:07.92Z",
+            "lastActivityDateTime": "2026-12-02T09:27:47.287Z"
+          },
+          {
+            "id": "963470866",
+            "sourceSessionId": "feedface-2fd1-c268-06cc-b6c9bff3d047",
+            "consumedQuantity": 316.49,
+            "unit": "copilotCredit",
+            "firstActivityDateTime": "2026-12-02T08:09:28.667Z",
+            "lastActivityDateTime": "2026-12-02T08:35:09.663Z"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Display Name,User Principal Name,Monthly credit limit,Monthly credits used,User ID,Microsoft 365 Copilot license,Last activity date,Session Count,% Used
+redacted-a3a84b8d,user-85a36ade@example.invalid,180000,51869,redacted-4b0b7ef9,Yes,2026-10-30T00:00:00,52,28.82
+redacted-b008e2c9,user-9ba2092c@example.invalid,180000,17649,redacted-0ba3f789,Yes,2026-10-30T00:00:00,22,9.8
+redacted-4e9ddb9d,user-998466d7@example.invalid,180000,13170,redacted-208b471c,Yes,2026-10-30T00:00:00,5,7.32
+redacted-52e7e6ae,user-8be369b6@example.invalid,180000,9985,redacted-08f01487,Yes,2026-10-30T00:00:00,5,5.55
+redacted-14aafb7a,user-c893ec04@example.invalid,180000,6157,redacted-706c254e,Yes,2026-10-28T00:00:00,3,3.42
+redacted-1a64680b,user-69c85c32@example.invalid,180000,0,redacted-4bad036f,Yes,2026-10-30T00:00:00,0,0

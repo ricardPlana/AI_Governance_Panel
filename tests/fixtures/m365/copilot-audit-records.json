@@ -1,0 +1,794 @@
+{
+  "value": [
+    {
+      "id": "933787152",
+      "createdDateTime": "2026-11-24T07:50:26Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-e4f4-5d91-e1d0-507e203ff8be",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-2f152c2c@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentName": "redacted-ac1b1031",
+        "AppIdentity": "Copilot.M365Copilot.CoworkChat",
+        "CreationTime": "2026-11-24T07:50:26Z",
+        "Id": "933787152",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-2f152c2c",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "cowork",
+          "ThreadId": "19:redacted-caae46edd59ee3fe@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [
+            {
+              "Id": "957238710",
+              "Name": "redacted-b639c298"
+            },
+            {
+              "Id": "907674368",
+              "Name": "redacted-184c9dfc"
+            },
+            {
+              "Id": "923464230",
+              "Name": "redacted-e9db4fff"
+            },
+            {
+              "Id": "995427777",
+              "Name": "redacted-f41b4499"
+            },
+            {
+              "Id": "992037150",
+              "Name": "redacted-470d0b13"
+            },
+            {
+              "Id": "986435908",
+              "Name": "redacted-e1b06d1f"
+            },
+            {
+              "Id": "949638907",
+              "Name": "redacted-e574d3d5"
+            },
+            {
+              "Id": "989722420",
+              "Name": "redacted-8284831f"
+            }
+          ],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "Action": null
+            }
+          ],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "947089451",
+              "isPrompt": true
+            },
+            {
+              "Id": "964317151",
+              "isPrompt": false
+            },
+            {
+              "Id": "979516757",
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": [
+            {
+              "ModelName": "claude-opus-5-5",
+              "ModelProviderName": "Anthropic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "949565033",
+      "createdDateTime": "2026-11-10T11:46:09Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-4b0b-7ef9-2900-553eabddfb9e",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentName": "redacted-ac1b1031",
+        "AppIdentity": "Copilot.M365Copilot.CoworkChat",
+        "CreationTime": "2026-11-10T11:46:09Z",
+        "Id": "949565033",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-85a36ade",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "cowork",
+          "ThreadId": "19:redacted-7488f1af57ceee63@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [
+            {
+              "Id": "907674368",
+              "Name": "redacted-184c9dfc"
+            },
+            {
+              "Id": "900197859",
+              "Name": "redacted-d696a8bf"
+            },
+            {
+              "Id": "989722420",
+              "Name": "redacted-8284831f"
+            }
+          ],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "956408317",
+              "isPrompt": true
+            },
+            {
+              "Id": "949427209",
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": [
+            {
+              "ModelName": "claude-opus-5-5",
+              "ModelProviderName": "Anthropic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "982003954",
+      "createdDateTime": "2026-10-15T14:03:46Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-c40c-3161-5ee5-633406c84c76",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-5e9420dc@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentName": "redacted-ac1b1031",
+        "AppIdentity": "Copilot.M365Copilot.CoworkChat",
+        "CreationTime": "2026-10-15T14:03:46Z",
+        "Id": "982003954",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-5e9420dc",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "cowork",
+          "ThreadId": "19:redacted-03836fa9da5d45e6@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [
+            {
+              "Id": "993380749",
+              "Name": "redacted-8ea81776"
+            },
+            {
+              "Id": "957238710",
+              "Name": "redacted-b639c298"
+            },
+            {
+              "Id": "907674368",
+              "Name": "redacted-184c9dfc"
+            },
+            {
+              "Id": "923464230",
+              "Name": "redacted-e9db4fff"
+            },
+            {
+              "Id": "992037150",
+              "Name": "redacted-470d0b13"
+            },
+            {
+              "Id": "986435908",
+              "Name": "redacted-e1b06d1f"
+            },
+            {
+              "Id": "949638907",
+              "Name": "redacted-e574d3d5"
+            },
+            {
+              "Id": "921258345",
+              "Name": "redacted-0d302267"
+            },
+            {
+              "Id": "989722420",
+              "Name": "redacted-8284831f"
+            }
+          ],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            },
+            {
+              "Type": "",
+              "Action": null
+            }
+          ],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "927491958",
+              "isPrompt": false
+            },
+            {
+              "Id": "981268236",
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": [
+            {
+              "ModelName": "claude-opus-5-5",
+              "ModelProviderName": "Anthropic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "936870551",
+      "createdDateTime": "2026-06-23T10:37:40Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-4b0b-7ef9-2900-553eabddfb9e",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentName": "redacted-ac1b1031",
+        "AppIdentity": "Copilot.M365Copilot.CoworkChat",
+        "CreationTime": "2026-06-23T10:37:40Z",
+        "Id": "936870551",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-85a36ade",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "cowork",
+          "ThreadId": "19:redacted-c4d8785d6e5faca8@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [
+            {
+              "Id": "957238710",
+              "Name": "redacted-b639c298"
+            },
+            {
+              "Id": "977750252",
+              "Name": "redacted-5e0a8edd"
+            }
+          ],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "979215441",
+              "isPrompt": true
+            },
+            {
+              "Id": "918574341",
+              "isPrompt": false
+            },
+            {
+              "Id": "918574341",
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": []
+        }
+      }
+    },
+    {
+      "id": "913608276",
+      "createdDateTime": "2026-11-24T15:08:28Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-5823-419c-294f-28af41825b98",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-67ef73d6@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentName": "redacted-ac1b1031",
+        "AppIdentity": "Copilot.M365Copilot.CoworkChat",
+        "CreationTime": "2026-11-24T15:08:28Z",
+        "Id": "913608276",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-67ef73d6",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "cowork",
+          "ThreadId": "19:redacted-2f12bffbf793fd42@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "904723020",
+              "isPrompt": true
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": []
+        }
+      }
+    },
+    {
+      "id": "944891128",
+      "createdDateTime": "2026-08-27T11:09:15Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-0d8e-7a5c-3fac-556b05023d14",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-b330bc07@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AppIdentity": "Copilot.M365Copilot.WebChat",
+        "CreationTime": "2026-08-27T11:09:15Z",
+        "Id": "944891128",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-b330bc07",
+        "ClientRegion": "",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "Office",
+          "ConversationId": "feedface-5779-8b66-30fd-d1c40343ae9e",
+          "DLPEvaluationDeferred@odata.type": "#Int64",
+          "DLPEvaluationDeferred": 0,
+          "LicenseType": "Starter",
+          "MemoryUpdated": false,
+          "ThreadId": "19:redacted-ea6ee3ea7e74c1f6@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [
+            {
+              "Id": "902678823",
+              "Name": "redacted-dab91284"
+            }
+          ],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "GuardrailDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "GuardrailDetails": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "954497099",
+              "JailbreakDetected": false,
+              "isPrompt": true
+            },
+            {
+              "Id": "950017582",
+              "JailbreakDetected": false,
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": [
+            {
+              "ModelName": "gpt-55-medium",
+              "ModelProviderName": "OpenAI"
+            }
+          ],
+          "TargetTaskIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "TargetTaskIds": []
+        }
+      }
+    },
+    {
+      "id": "912189766",
+      "createdDateTime": "2026-11-18T12:03:52Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-8a78-6477-976d-a4797971d15e",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-a94064c0@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AppIdentity": "Copilot.M365Copilot.WebChat",
+        "CreationTime": "2026-11-18T12:03:52Z",
+        "Id": "912189766",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-a94064c0",
+        "ClientRegion": "",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "Office",
+          "ConversationId": "feedface-5599-4e49-d400-9221fcdf4fff",
+          "DLPEvaluationDeferred@odata.type": "#Int64",
+          "DLPEvaluationDeferred": 0,
+          "LicenseType": "Premium",
+          "MemoryUpdated": false,
+          "ThreadId": "19:redacted-7854196b2ea2cf30@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [
+            {
+              "Id": "902678823",
+              "Name": "redacted-dab91284"
+            }
+          ],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "GuardrailDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "GuardrailDetails": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "963140564",
+              "JailbreakDetected": false,
+              "isPrompt": true
+            },
+            {
+              "Id": "962964336",
+              "JailbreakDetected": false,
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": [
+            {
+              "ModelName": "gpt-55-medium",
+              "ModelProviderName": "OpenAI"
+            }
+          ],
+          "TargetTaskIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "TargetTaskIds": []
+        }
+      }
+    },
+    {
+      "id": "933699198",
+      "createdDateTime": "2026-09-09T14:33:25Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-f5b1-2466-c158-8f938b6cacee",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-70d5be51@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentId": "WordDraftingAgent",
+        "AgentName": "redacted-b3412073",
+        "AppIdentity": "MicrosoftAgent.redacted-b3412073.redacted-dab91284_WordDraftingAgent",
+        "CreationTime": "2026-09-09T14:33:25Z",
+        "Id": "933699198",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "SubjectType": "13",
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-70d5be51",
+        "ClientRegion": "",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "Word",
+          "ConversationId": "feedface-7da2-0ed0-6c45-6dbe6d6886c2",
+          "DLPEvaluationDeferred@odata.type": "#Int64",
+          "DLPEvaluationDeferred": 0,
+          "LicenseType": "Premium",
+          "MemoryUpdated": false,
+          "TargetAgentName": "redacted-b3412073",
+          "TargetPlatformAgentId": "redacted-dab91284_WordDraftingAgent",
+          "ThreadId": "19:redacted-b15454be1d9a86a5@thread.v2",
+          "AISystemPlugin@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AISystemPlugin": [],
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "Contexts@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Contexts": [],
+          "GuardrailDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "GuardrailDetails": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Messages@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "Messages": [
+            {
+              "Id": "948681632",
+              "JailbreakDetected": false,
+              "isPrompt": true
+            },
+            {
+              "Id": "933440451",
+              "JailbreakDetected": false,
+              "isPrompt": false
+            }
+          ],
+          "ModelTransparencyDetails@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "ModelTransparencyDetails": [
+            {
+              "ModelName": "gpt-55-none",
+              "ModelProviderName": "OpenAI"
+            }
+          ],
+          "TargetTaskIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "TargetTaskIds": []
+        }
+      }
+    },
+    {
+      "id": "970975312",
+      "createdDateTime": "2026-10-13T15:03:04Z",
+      "auditLogRecordType": "CopilotInteraction",
+      "operation": "CopilotInteraction",
+      "organizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+      "userType": "Regular",
+      "userId": "feedface-f019-594c-245e-b9b94c0f707e",
+      "service": "Copilot",
+      "objectId": null,
+      "userPrincipalName": "user-4c8efdad@example.invalid",
+      "administrativeUnits": [
+        ""
+      ],
+      "auditData": {
+        "@odata.type": "#microsoft.graph.security.copilotInteractionAuditRecord",
+        "AgentBlueprintId": "feedface-f799-a323-619e-fbeed3fa7885",
+        "AgentId": "feedface-4e77-a4d8-db55-e4d0a34868f6",
+        "AgentPlatform": "CopilotStudio",
+        "AppIdentity": "Copilot.Studio.feedface-1724-dea7-cd95-b1e60f95552d-cr174_nuevo",
+        "CreationTime": "2026-10-13T15:03:04Z",
+        "Id": "970975312",
+        "Operation": "CopilotInteraction",
+        "OrganizationId": "feedface-263d-af8e-6fe7-823f2567ddfb",
+        "PlatformAgentId": "feedface-1724-dea7-cd95-b1e60f95552d_feedface-6eee-16cc-23b5-277b714017cc",
+        "RecordType@odata.type": "#Int64",
+        "RecordType": 261,
+        "UserType@odata.type": "#Int64",
+        "UserType": 0,
+        "Version@odata.type": "#Int64",
+        "Version": 1,
+        "Workload": "Copilot",
+        "UserId": "redacted-4c8efdad",
+        "ClientRegion": "prd",
+        "CopilotLogVersion": "1.0.0.0",
+        "CopilotEventData": {
+          "@odata.type": "#microsoft.graph.security.defaultAuditData",
+          "AppHost": "Copilot Studio",
+          "ConversationId": "feedface-c7cf-c848-3271-db3b4d375a48",
+          "PlatformAgentId": "feedface-1724-dea7-cd95-b1e60f95552d_feedface-6eee-16cc-23b5-277b714017cc",
+          "PlatformAgentType": "CopilotStudio",
+          "ThreadId": "19:redacted-30031e078d7f44a9@thread.v2",
+          "AccessedResources@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "AccessedResources": [],
+          "MessageIds@odata.type": "#Collection(microsoft.graph.security.defaultAuditData)",
+          "MessageIds": [],
+          "Contexts": []
+        }
+      }
+    }
+  ]
+}

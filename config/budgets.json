@@ -1,0 +1,21 @@
+{
+  "monthly": [
+    { "surface": "GitHubCopilot", "budgetEur": 1000, "warnAtPct": 80 },
+    { "surface": "M365Copilot", "budgetEur": 3000, "warnAtPct": 80 },
+    { "surface": "CopilotStudio", "budgetEur": 500, "warnAtPct": 75 }
+  ],
+  "capacity": [
+    {
+      "surface": "CopilotStudio",
+      "kind": "prepaid_credits",
+      "quantity": 25000,
+      "validFrom": "2026-01-01"
+    },
+    {
+      "surface": "GitHubCopilot",
+      "kind": "premium_request_allowance_per_user",
+      "quantity": 300,
+      "validFrom": "2026-01-01"
+    }
+  ]
+}

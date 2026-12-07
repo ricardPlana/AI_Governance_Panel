@@ -1,0 +1,171 @@
+{
+  "capturedDay": "2026-11-30",
+  "capturedMonth": "2026-11",
+  "tenantBalance": {
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#microsoft.graph.costManagementTenantCreditBalance",
+    "billingMethodBalances": [
+      {
+        "billingMethod": "prepaidCredits",
+        "purchasedQuantity": 350000,
+        "consumedQuantity": 774.2846079999997,
+        "remainingQuantity": 290000,
+        "unit": "copilotCredit",
+        "dataStatus": {
+          "lastModifiedDateTime": "2026-12-01T08:54:30.29Z"
+        }
+      },
+      {
+        "billingMethod": "payAsYouGo",
+        "consumedQuantity": 0,
+        "unit": "copilotCredit",
+        "dataStatus": {
+          "lastModifiedDateTime": "2026-12-01T08:54:30.29Z"
+        }
+      }
+    ]
+  },
+  "funding": {
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/fundingUsageRecords",
+    "value": [
+      {
+        "fundingClass": "prepaid",
+        "consumedQuantity": 178316.4067171,
+        "unit": "copilotCredit",
+        "dataStatus": {
+          "latestSourceDateTime": "2026-11-30T22:54:27.87Z"
+        }
+      },
+      {
+        "fundingClass": "nonBillable",
+        "consumedQuantity": 1.2,
+        "unit": "copilotCredit",
+        "dataStatus": {
+          "latestSourceDateTime": "2026-11-30T22:54:27.87Z"
+        }
+      },
+      {
+        "fundingClass": "overage",
+        "consumedQuantity": 0,
+        "unit": "copilotCredit",
+        "dataStatus": {
+          "latestSourceDateTime": "2026-11-30T22:54:27.87Z"
+        }
+      },
+      {
+        "fundingClass": "payAsYouGo",
+        "consumedQuantity": 0,
+        "unit": "copilotCredit",
+        "dataStatus": {
+          "latestSourceDateTime": "2026-11-30T22:54:27.87Z"
+        }
+      }
+    ]
+  },
+  "serviceUsage": {
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/serviceUsageRecords",
+    "value": [
+      {
+        "serviceId": "cowork",
+        "consumedQuantity": 6103.067260000002,
+        "unit": "copilotCredit"
+      }
+    ]
+  },
+  "userUsage": {
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/usageReports/userUsageRecords",
+    "@odata.count": 13,
+    "value": [
+      {
+        "userId": "941220023",
+        "consumedQuantity": 1262.242248,
+        "unit": "copilotCredit",
+        "sessionCount": 4
+      },
+      {
+        "userId": "943954892",
+        "consumedQuantity": 963.3484929999997,
+        "unit": "copilotCredit",
+        "sessionCount": 2
+      },
+      {
+        "userId": "945833670",
+        "consumedQuantity": 889.2083880000001,
+        "unit": "copilotCredit",
+        "sessionCount": 1
+      },
+      {
+        "userId": "916364531",
+        "consumedQuantity": 604.043709,
+        "unit": "copilotCredit",
+        "sessionCount": 1
+      },
+      {
+        "userId": "959044613",
+        "consumedQuantity": 481.3413869999998,
+        "unit": "copilotCredit",
+        "sessionCount": 1
+      }
+    ]
+  },
+  "users": {
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users(id,userPrincipalName,displayName)",
+    "value": [
+      {
+        "id": "916364531",
+        "userPrincipalName": "user-0dc2015c@example.invalid",
+        "displayName": "redacted-08fd9c35"
+      },
+      {
+        "id": "945833670",
+        "userPrincipalName": "user-6adc8f66@example.invalid",
+        "displayName": "redacted-0bfdf254"
+      },
+      {
+        "id": "941220023",
+        "userPrincipalName": "user-2f152c2c@example.invalid",
+        "displayName": "redacted-3edb6f20"
+      },
+      {
+        "id": "959044613",
+        "userPrincipalName": "user-85a36ade@example.invalid",
+        "displayName": "redacted-a3a84b8d"
+      },
+      {
+        "id": "943954892",
+        "userPrincipalName": "user-6bf165de@example.invalid",
+        "displayName": "redacted-22ce8660"
+      }
+    ]
+  },
+  "spendingPolicies": {
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#copilot/costManagement/spendingPolicies",
+    "value": [
+      {
+        "@odata.type": "#microsoft.graph.selectedGroupsSpendingPolicy",
+        "@odata.etag": "\"feedface-de40-a56b-01b1-2cfc984d5be3\"",
+        "id": "955985903",
+        "displayName": "redacted-47a266df",
+        "status": "enabled",
+        "billingMethods": "prepaidCredits,payAsYouGo",
+        "createdDateTime": "2026-07-21T10:11:09Z",
+        "lastModifiedDateTime": "2026-10-30T20:50:49Z",
+        "billingInstrument": {
+          "billingSubscriptionId": "feedface-542c-4cec-9933-1e64cfb28a06",
+          "billingResourceGroup": "copilot-credits-rg",
+          "billingRegion": "europe",
+          "billingResourceId": "/subscriptions/feedface-542c-4cec-9933-1e64cfb28a06/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/redacted-47a266df",
+          "provisioningStatus": "succeeded"
+        },
+        "periodLimit": {
+          "@odata.type": "#microsoft.graph.limitedCostManagementQuantity",
+          "unit": "copilotCredit",
+          "value": 180000
+        },
+        "perUserLimit": {
+          "@odata.type": "#microsoft.graph.unlimitedCostManagementQuantity",
+          "unit": "copilotCredit"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# LF everywhere, whatever core.autocrlf says. Prettier enforces LF, and the shell scripts copied into
+# containers (docker/app/*.envsh) cannot be sourced with CRLF endings.
+* text=auto eol=lf
+
+*.png binary
+*.pfx binary

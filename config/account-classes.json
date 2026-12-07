@@ -1,0 +1,58 @@
+{
+  "rules": [
+    {
+      "matchOn": "displayName",
+      "pattern": "Room %",
+      "class": "room",
+      "reason": "Meeting room resource mailbox, named 'Room <name>'. Replace with your tenant's convention."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "room-%",
+      "class": "room",
+      "reason": "Meeting rooms whose display name carries the capacity rather than the word 'room'."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "printer%",
+      "class": "device",
+      "reason": "Networked printer/scanner mailbox."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "no-reply%",
+      "class": "service",
+      "reason": "Outbound-only system mailbox."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "svc-%",
+      "class": "service",
+      "reason": "Service accounts, named svc-<purpose>."
+    },
+    {
+      "matchOn": "displayName",
+      "pattern": "Department %",
+      "class": "shared",
+      "reason": "Department shared mailbox; the UPN looks like a person's, so only the display name identifies it."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "finance%",
+      "class": "shared",
+      "reason": "Finance shared mailbox."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "hr%",
+      "class": "shared",
+      "reason": "HR shared mailbox."
+    },
+    {
+      "matchOn": "upn",
+      "pattern": "support%",
+      "class": "shared",
+      "reason": "Support desk shared mailbox."
+    }
+  ]
+}

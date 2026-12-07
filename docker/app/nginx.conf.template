@@ -1,0 +1,52 @@
+# A local stand-in for Static Web Apps. Rendered by the nginx entrypoint; ${AIGOV_*} values come
+# from 15-aigov-principal.envsh. Mirrors infra/staticwebapp.config.json where it can: SPA fallback,
+# the same security headers, /api proxied with the caller's principal.
+#
+# What it does NOT emulate: sign-in. Every visitor is the one development principal, which is why
+# docker/docker-compose.yml publishes this on 127.0.0.1 only.
+
+server {
+    listen 8080;
+    server_name _;
+    root /usr/share/nginx/html;
+
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "no-referrer" always;
+
+    # SWA's identity endpoint, answered with the development principal.
+    location = /.auth/me {
+        default_type application/json;
+        add_header Cache-Control "no-store" always;
+        add_header X-Content-Type-Options "nosniff" always;
+        return 200 '{"clientPrincipal":${AIGOV_PRINCIPAL_JSON}}';
+    }
+    location /.auth/ {
+        return 302 /;
+    }
+    location = /login {
+        return 302 /;
+    }
+    location = /logout {
+        return 302 /;
+    }
+
+    # proxy_set_header replaces any x-ms-client-principal the browser sends, so a caller cannot
+    # promote itself by setting the header by hand.
+    location /api/ {
+        proxy_pass http://${AIGOV_API_UPSTREAM};
+        proxy_set_header x-ms-client-principal "${AIGOV_PRINCIPAL_B64}";
+        proxy_set_header Host $host;
+        proxy_read_timeout 120s;
+    }
+
+    # Hashed by Vite, so safe to cache hard.
+    location /assets/ {
+        try_files $uri =404;
+        expires 1y;
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

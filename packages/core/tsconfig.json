@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist"
+  },
+  /* Test files are deliberately included so `npm run typecheck` covers them too. They emit into
+     dist/ alongside the source, which is harmless for a private, unpublished package. */
+  "include": ["src/**/*.ts"]
+}

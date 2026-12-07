@@ -1,0 +1,20 @@
+{
+  "name": "@aigov/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HTTP API over the KPI views",
+  "main": "dist/functions.js",
+  "scripts": {
+    "build": "tsc --build",
+    "start": "func start --port ${AIGOV_API_PORT:-7080}"
+  },
+  "dependencies": {
+    "@aigov/core": "*",
+    "@azure/functions": "^4.7.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

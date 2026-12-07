@@ -1,0 +1,22 @@
+{
+  "value": [
+    {
+      "botcomponentid": "feedface-c0m1-4000-8000-000000000001",
+      "name": "redacted-topic-greeting",
+      "componenttype": 0,
+      "_parentbotid_value": "feedface-b0t1-4000-8000-00000000aaaa"
+    },
+    {
+      "botcomponentid": "feedface-c0m2-4000-8000-000000000002",
+      "name": "redacted-topic-escalate",
+      "componenttype": 0,
+      "_parentbotid_value": "feedface-b0t1-4000-8000-00000000aaaa"
+    },
+    {
+      "botcomponentid": "feedface-c0m3-4000-8000-000000000003",
+      "name": "redacted-topic-reset",
+      "componenttype": 0,
+      "_parentbotid_value": "feedface-b0t2-4000-8000-00000000bbbb"
+    }
+  ]
+}

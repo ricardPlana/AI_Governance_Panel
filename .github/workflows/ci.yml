@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Format check
+        run: npm run format:check
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      # The deployable API is a bundle, not the compiled workspace — SWA cannot resolve @aigov/core.
+      # Building it here means a dependency that does not bundle fails a pull request rather than a
+      # deploy.
+      - name: Bundle API
+        run: npm run build:api
+
+      - name: Bundle collector host
+        run: npm run build:collector
+
+      # Unit tier only — deliberately no database and no network. Integration tests
+      # (*.int.test.ts) need the SQL container and run locally; live APIs are never called from
+      # CI, only from the fixture capture harness. See CLAUDE.md.
+      - name: Unit tests
+        run: npm test

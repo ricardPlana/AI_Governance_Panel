@@ -1,0 +1,12 @@
+{
+  "channel": "teams",
+  "webhookEnvVar": "AIGOV_TEAMS_WEBHOOK",
+  "rules": {
+    "collectorStale": true,
+    "budgetThreshold": true,
+    "premiumAllowance": true,
+    "studioPrepaidRunway": true,
+    "agentWithoutOwner": true,
+    "foundryAnomaly": true
+  }
+}

@@ -1,0 +1,1840 @@
+{
+  "value": [
+    {
+      "id": "928727879",
+      "createdDateTime": "2026-11-20T02:25:07Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-2f152c2c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_1/Documents/Documents/Cowork/otra carpeta/archivo1.bin",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_1/Documents/Documents/Cowork/otra carpeta/archivo1.bin"
+      }
+    },
+    {
+      "id": "981375666",
+      "createdDateTime": "2026-11-20T03:13:19Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/otra carpeta/archivo2.bin",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/otra carpeta/archivo2.bin"
+      }
+    },
+    {
+      "id": "969475022",
+      "createdDateTime": "2026-11-20T05:56:31Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "920834645",
+      "createdDateTime": "2026-11-20T05:56:59Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo3.pptx",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo3.pptx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo3.pptx"
+      }
+    },
+    {
+      "id": "937126714",
+      "createdDateTime": "2026-11-20T05:58:36Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "969390682",
+      "createdDateTime": "2026-11-20T06:02:47Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "972998955",
+      "createdDateTime": "2026-11-20T06:04:26Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo3.pptx",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo3.pptx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo3.pptx"
+      }
+    },
+    {
+      "id": "988860263",
+      "createdDateTime": "2026-11-20T06:04:55Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "946217460",
+      "createdDateTime": "2026-11-20T07:40:04Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-c4c1-874f-159d-3e29cee8fb43/workspace/archivo4.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo4.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-c4c1-874f-159d-3e29cee8fb43/workspace/archivo4.json"
+      }
+    },
+    {
+      "id": "953619618",
+      "createdDateTime": "2026-11-20T07:41:06Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20"
+      }
+    },
+    {
+      "id": "988016232",
+      "createdDateTime": "2026-11-20T07:41:07Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20/output",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20/output"
+      }
+    },
+    {
+      "id": "964675742",
+      "createdDateTime": "2026-11-20T07:41:07Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20/output/archivo5.xlsx",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo5.xlsx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20/output/archivo5.xlsx"
+      }
+    },
+    {
+      "id": "904504959",
+      "createdDateTime": "2026-11-20T07:41:07Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-20"
+      }
+    },
+    {
+      "id": "921120286",
+      "createdDateTime": "2026-11-20T07:41:48Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-c4c1-874f-159d-3e29cee8fb43/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-c4c1-874f-159d-3e29cee8fb43/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "937423865",
+      "createdDateTime": "2026-11-20T07:43:52Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-c4c1-874f-159d-3e29cee8fb43/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-c4c1-874f-159d-3e29cee8fb43/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "956898861",
+      "createdDateTime": "2026-11-20T10:23:29Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-483b-de24-f8ba-7abbd61acc56/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-483b-de24-f8ba-7abbd61acc56/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "938441349",
+      "createdDateTime": "2026-11-20T10:23:30Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20"
+      }
+    },
+    {
+      "id": "952352237",
+      "createdDateTime": "2026-11-20T10:23:30Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-483b-de24-f8ba-7abbd61acc56/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-483b-de24-f8ba-7abbd61acc56/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "971969855",
+      "createdDateTime": "2026-11-20T10:23:31Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20"
+      }
+    },
+    {
+      "id": "997124167",
+      "createdDateTime": "2026-11-20T10:23:31Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20"
+      }
+    },
+    {
+      "id": "948229540",
+      "createdDateTime": "2026-11-20T10:23:32Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20/input",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-11-20/input"
+      }
+    },
+    {
+      "id": "981276289",
+      "createdDateTime": "2026-11-20T10:25:48Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-483b-de24-f8ba-7abbd61acc56/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-483b-de24-f8ba-7abbd61acc56/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "941950136",
+      "createdDateTime": "2026-11-20T13:04:05Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-ccf8b8ba@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_5/Documents/Documents/Cowork/Projects/Cliente1-00000001",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_5/Documents/Documents/Cowork/Projects/Cliente1-00000001"
+      }
+    },
+    {
+      "id": "938635318",
+      "createdDateTime": "2026-11-21T05:33:28Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/events.jsonl",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "events.jsonl",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/events.jsonl"
+      }
+    },
+    {
+      "id": "919930791",
+      "createdDateTime": "2026-11-21T05:33:29Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploadedPartial",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo6.md",
+      "auditData": {
+        "Operation": "FileUploadedPartial",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo6.md",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo6.md"
+      }
+    },
+    {
+      "id": "975441029",
+      "createdDateTime": "2026-11-21T05:33:30Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo6.md",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo6.md",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-19/output/archivo6.md"
+      }
+    },
+    {
+      "id": "991752562",
+      "createdDateTime": "2026-11-21T05:35:45Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-fd95-786a-d4ea-741d27778bd7/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "945186576",
+      "createdDateTime": "2026-11-22T18:02:35Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-cd93-b25a-b863-94b2ea203925/workspace/events.jsonl",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "events.jsonl",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-cd93-b25a-b863-94b2ea203925/workspace/events.jsonl"
+      }
+    },
+    {
+      "id": "996950067",
+      "createdDateTime": "2026-11-22T18:02:36Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22"
+      }
+    },
+    {
+      "id": "997016698",
+      "createdDateTime": "2026-11-22T18:02:36Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22"
+      }
+    },
+    {
+      "id": "943054975",
+      "createdDateTime": "2026-11-22T18:02:36Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22"
+      }
+    },
+    {
+      "id": "962953161",
+      "createdDateTime": "2026-11-22T18:02:36Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22/output",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-22/output"
+      }
+    },
+    {
+      "id": "984390535",
+      "createdDateTime": "2026-11-22T18:04:39Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-cd93-b25a-b863-94b2ea203925/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-cd93-b25a-b863-94b2ea203925/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "981363563",
+      "createdDateTime": "2026-11-23T13:59:20Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-4fa8-b622-fd23-ed0951e7d28d/workspace/archivo7.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo7.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-4fa8-b622-fd23-ed0951e7d28d/workspace/archivo7.json"
+      }
+    },
+    {
+      "id": "951049309",
+      "createdDateTime": "2026-11-23T13:59:21Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23"
+      }
+    },
+    {
+      "id": "954174982",
+      "createdDateTime": "2026-11-23T13:59:21Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-4fa8-b622-fd23-ed0951e7d28d/workspace/archivo8.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo8.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-4fa8-b622-fd23-ed0951e7d28d/workspace/archivo8.json"
+      }
+    },
+    {
+      "id": "969415178",
+      "createdDateTime": "2026-11-23T13:59:21Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23"
+      }
+    },
+    {
+      "id": "945470559",
+      "createdDateTime": "2026-11-23T13:59:21Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23"
+      }
+    },
+    {
+      "id": "965928243",
+      "createdDateTime": "2026-11-23T13:59:22Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23/output/archivo9.xlsx",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo9.xlsx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-23/output/archivo9.xlsx"
+      }
+    },
+    {
+      "id": "914776363",
+      "createdDateTime": "2026-11-23T14:01:04Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModifiedExtended",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-4fa8-b622-fd23-ed0951e7d28d/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileModifiedExtended",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-4fa8-b622-fd23-ed0951e7d28d/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "924504482",
+      "createdDateTime": "2026-11-23T17:27:42Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f908-1090-12a5-96d589714264/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f908-1090-12a5-96d589714264/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "989689604",
+      "createdDateTime": "2026-11-23T17:28:47Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23"
+      }
+    },
+    {
+      "id": "984040118",
+      "createdDateTime": "2026-11-23T17:28:48Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23"
+      }
+    },
+    {
+      "id": "946070688",
+      "createdDateTime": "2026-11-23T17:28:48Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23"
+      }
+    },
+    {
+      "id": "918134604",
+      "createdDateTime": "2026-11-23T17:28:49Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23/input",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-23/input"
+      }
+    },
+    {
+      "id": "964119836",
+      "createdDateTime": "2026-11-23T17:29:51Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f908-1090-12a5-96d589714264/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f908-1090-12a5-96d589714264/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "994072774",
+      "createdDateTime": "2026-11-24T08:06:24Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/project.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "project.json",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/project.json"
+      }
+    },
+    {
+      "id": "992575295",
+      "createdDateTime": "2026-11-24T08:06:47Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/project.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "project.json",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/project.json"
+      }
+    },
+    {
+      "id": "932765604",
+      "createdDateTime": "2026-11-24T08:06:47Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/references.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "references.json",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/references.json"
+      }
+    },
+    {
+      "id": "917956164",
+      "createdDateTime": "2026-11-24T08:07:57Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/references.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "references.json",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente2-00000002/references.json"
+      }
+    },
+    {
+      "id": "992335579",
+      "createdDateTime": "2026-11-24T08:08:58Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "940356235",
+      "createdDateTime": "2026-11-24T08:09:27Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/archivo10.bin",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo10.bin",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/archivo10.bin"
+      }
+    },
+    {
+      "id": "966810949",
+      "createdDateTime": "2026-11-24T08:09:57Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24"
+      }
+    },
+    {
+      "id": "908777699",
+      "createdDateTime": "2026-11-24T08:09:58Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24/input",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24/input"
+      }
+    },
+    {
+      "id": "919283076",
+      "createdDateTime": "2026-11-24T08:09:58Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24"
+      }
+    },
+    {
+      "id": "943172099",
+      "createdDateTime": "2026-11-24T08:09:58Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-24"
+      }
+    },
+    {
+      "id": "995828055",
+      "createdDateTime": "2026-11-24T08:11:01Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "980230545",
+      "createdDateTime": "2026-11-24T10:39:46Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "936448088",
+      "createdDateTime": "2026-11-24T10:39:51Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24"
+      }
+    },
+    {
+      "id": "996668411",
+      "createdDateTime": "2026-11-24T10:39:52Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24"
+      }
+    },
+    {
+      "id": "915239260",
+      "createdDateTime": "2026-11-24T10:39:52Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24"
+      }
+    },
+    {
+      "id": "927308125",
+      "createdDateTime": "2026-11-24T10:39:53Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24/input",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/resumen-de-la-reunión-semanal-2026-11-24/input"
+      }
+    },
+    {
+      "id": "987374232",
+      "createdDateTime": "2026-11-24T10:41:59Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "956424706",
+      "createdDateTime": "2026-11-24T11:16:25Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "957417648",
+      "createdDateTime": "2026-11-24T11:20:20Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FilePreviewed",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-10-24/output/archivo11.pptx",
+      "auditData": {
+        "Operation": "FilePreviewed",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo11.pptx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-10-24/output/archivo11.pptx"
+      }
+    },
+    {
+      "id": "907865237",
+      "createdDateTime": "2026-11-24T11:20:23Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-10-24/output/archivo11.pptx",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo11.pptx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_2/Documents/Documents/Cowork/Tasks/gap02-discussion-in-spanish-2026-10-24/output/archivo11.pptx"
+      }
+    },
+    {
+      "id": "966182610",
+      "createdDateTime": "2026-11-24T11:20:28Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-85a36ade@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_2/Document Library/cowork/sessions/feedface-8fc9-8aa9-28e6-744c05a7a4d9/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "925956301",
+      "createdDateTime": "2026-11-25T07:18:14Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-8d10-766f-b0ec-4e6fd05f0be5/workspace/events.jsonl",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "events.jsonl",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-8d10-766f-b0ec-4e6fd05f0be5/workspace/events.jsonl"
+      }
+    },
+    {
+      "id": "975750785",
+      "createdDateTime": "2026-11-25T07:18:15Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25"
+      }
+    },
+    {
+      "id": "926662002",
+      "createdDateTime": "2026-11-25T07:18:15Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25"
+      }
+    },
+    {
+      "id": "966281739",
+      "createdDateTime": "2026-11-25T07:18:15Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25"
+      }
+    },
+    {
+      "id": "971620657",
+      "createdDateTime": "2026-11-25T07:18:16Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploadedPartial",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25/input/archivo12.docx",
+      "auditData": {
+        "Operation": "FileUploadedPartial",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo12.docx",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/informe-trimestral-de-ventas-2026-11-25/input/archivo12.docx"
+      }
+    },
+    {
+      "id": "907180481",
+      "createdDateTime": "2026-11-25T07:19:52Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-8d10-766f-b0ec-4e6fd05f0be5/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-8d10-766f-b0ec-4e6fd05f0be5/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "947021308",
+      "createdDateTime": "2026-11-25T09:40:44Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/events.jsonl",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "events.jsonl",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-9f44-3728-ba49-848942f81360/workspace/events.jsonl"
+      }
+    },
+    {
+      "id": "974171034",
+      "createdDateTime": "2026-11-25T10:48:51Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-6490-c6ec-de0e-d2ca3b736a75/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-6490-c6ec-de0e-d2ca3b736a75/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "943972733",
+      "createdDateTime": "2026-11-25T10:49:14Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25"
+      }
+    },
+    {
+      "id": "955288972",
+      "createdDateTime": "2026-11-25T10:49:14Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25"
+      }
+    },
+    {
+      "id": "977204321",
+      "createdDateTime": "2026-11-25T10:49:14Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25"
+      }
+    },
+    {
+      "id": "935470170",
+      "createdDateTime": "2026-11-25T10:49:15Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploadedPartial",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25/input/archivo13.png",
+      "auditData": {
+        "Operation": "FileUploadedPartial",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo13.png",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/gap-analysis-del-proceso-2026-11-25/input/archivo13.png"
+      }
+    },
+    {
+      "id": "924248637",
+      "createdDateTime": "2026-11-25T10:50:55Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-6490-c6ec-de0e-d2ca3b736a75/workspace/_cowork_bundle.zip",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_bundle.zip",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-6490-c6ec-de0e-d2ca3b736a75/workspace/_cowork_bundle.zip"
+      }
+    },
+    {
+      "id": "983577670",
+      "createdDateTime": "2026-11-25T12:53:05Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003"
+      }
+    },
+    {
+      "id": "994691729",
+      "createdDateTime": "2026-11-25T12:53:05Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003"
+      }
+    },
+    {
+      "id": "980951093",
+      "createdDateTime": "2026-11-25T12:54:10Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "SharePoint",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50"
+      }
+    },
+    {
+      "id": "963913795",
+      "createdDateTime": "2026-11-25T12:58:32Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50/workspace/events.jsonl",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "events.jsonl",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50/workspace/events.jsonl"
+      }
+    },
+    {
+      "id": "961899145",
+      "createdDateTime": "2026-11-25T12:58:33Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25"
+      }
+    },
+    {
+      "id": "924640907",
+      "createdDateTime": "2026-11-25T12:58:33Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50/workspace/archivo14.json",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo14.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50/workspace/archivo14.json"
+      }
+    },
+    {
+      "id": "977110746",
+      "createdDateTime": "2026-11-25T12:58:34Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25"
+      }
+    },
+    {
+      "id": "973252417",
+      "createdDateTime": "2026-11-25T12:58:34Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25/output",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25/output"
+      }
+    },
+    {
+      "id": "993706593",
+      "createdDateTime": "2026-11-25T12:58:34Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Tasks/plan-de-migración-de-datos-2026-11-25"
+      }
+    },
+    {
+      "id": "991614641",
+      "createdDateTime": "2026-11-25T13:00:37Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-63f2-1349-6ad9-f6bd638ddc50/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "988428019",
+      "createdDateTime": "2026-11-26T11:11:12Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploadedPartial",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f5cf-5b76-41b1-b02e7bd7082c/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileUploadedPartial",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f5cf-5b76-41b1-b02e7bd7082c/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "933460560",
+      "createdDateTime": "2026-11-26T11:11:13Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26"
+      }
+    },
+    {
+      "id": "967505595",
+      "createdDateTime": "2026-11-26T11:11:13Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderModified",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26",
+      "auditData": {
+        "Operation": "FolderModified",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26"
+      }
+    },
+    {
+      "id": "911974540",
+      "createdDateTime": "2026-11-26T11:11:13Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FolderCreated",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26",
+      "auditData": {
+        "Operation": "FolderCreated",
+        "Workload": "OneDrive",
+        "ItemType": "Folder",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": null,
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26"
+      }
+    },
+    {
+      "id": "939273765",
+      "createdDateTime": "2026-11-26T11:11:14Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploadedPartial",
+      "service": "OneDrive",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26/input/archivo13.png",
+      "auditData": {
+        "Operation": "FileUploadedPartial",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "archivo13.png",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_4/Documents/Documents/Cowork/Tasks/conversación-sobre-gap01-2026-11-26/input/archivo13.png"
+      }
+    },
+    {
+      "id": "925493727",
+      "createdDateTime": "2026-11-26T11:12:49Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-e72a8467@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f5cf-5b76-41b1-b02e7bd7082c/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261116.13",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_4/Document Library/cowork/sessions/feedface-f5cf-5b76-41b1-b02e7bd7082c/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "985428647",
+      "createdDateTime": "2026-12-03T15:55:53Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/archivo15.bin",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261128.9",
+        "SourceFileName": "archivo15.bin",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/archivo15.bin"
+      }
+    },
+    {
+      "id": "902547225",
+      "createdDateTime": "2026-12-03T15:56:37Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileUploaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003/memory.md",
+      "auditData": {
+        "Operation": "FileUploaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261128.9",
+        "SourceFileName": "memory.md",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003/memory.md"
+      }
+    },
+    {
+      "id": "955430472",
+      "createdDateTime": "2026-12-03T15:56:58Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261128.9",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/_cowork_parity.json"
+      }
+    },
+    {
+      "id": "984665365",
+      "createdDateTime": "2026-12-03T16:10:05Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileModified",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/events.jsonl",
+      "auditData": {
+        "Operation": "FileModified",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261128.9",
+        "SourceFileName": "events.jsonl",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/events.jsonl"
+      }
+    },
+    {
+      "id": "924185689",
+      "createdDateTime": "2026-12-03T16:24:22Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "OneDrive",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003/memory.md",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "OneDrive",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261128.9",
+        "SourceFileName": "memory.md",
+        "ObjectId": "https://example-my.sharepoint.invalid/personal/user_3/Documents/Documents/Cowork/Projects/Cliente1 - Gap01-00000003/memory.md"
+      }
+    },
+    {
+      "id": "925419023",
+      "createdDateTime": "2026-12-03T16:26:33Z",
+      "auditLogRecordType": "SharePointFileOperation",
+      "operation": "FileDownloaded",
+      "service": "SharePoint",
+      "userPrincipalName": "user-0dc2015c@example.invalid",
+      "objectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/_cowork_parity.json",
+      "auditData": {
+        "Operation": "FileDownloaded",
+        "Workload": "SharePoint",
+        "ItemType": "File",
+        "ApplicationDisplayName": "Copilot Cowork",
+        "UserAgent": "NONISV|Microsoft|CopilotCowork/20261128.9",
+        "SourceFileName": "_cowork_parity.json",
+        "ObjectId": "https://example.sharepoint.invalid/contentstorage/CSP_user_3/Document Library/cowork/sessions/feedface-8bc3-5fba-7a53-a8e6fc8c675b/workspace/_cowork_parity.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@aigov/collector-host",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Timer-triggered Azure Functions running the collectors nightly",
+  "main": "dist/functions.js",
+  "scripts": {
+    "build": "tsc --build",
+    "start": "func start --port 7081"
+  },
+  "dependencies": {
+    "@aigov/collectors": "*",
+    "@aigov/core": "*",
+    "@azure/functions": "^4.7.0"
+  }
+}
